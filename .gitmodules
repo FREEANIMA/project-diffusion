@@ -6,6 +6,10 @@
     path = diffusion-image-train
     url = https://github.com/FREEANIMA/diffusion-image-train.git
 
+[submodule "diffusion-image-cach"]
+    path = diffusion-image-cach
+    url = https://github.com/FREEANIMA/diffusion-image-cach.git
+
 [submodule "diffusion-video-train"]
     path = diffusion-video-train
     url = https://github.com/FREEANIMA/diffusion-video-train.git
