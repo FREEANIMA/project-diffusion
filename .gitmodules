@@ -2,13 +2,9 @@
     path = diffusion-inference
     url = https://github.com/FREEANIMA/diffusion-inference.git
 
-[submodule "diffusion-llm-train"]
-    path = diffusion-llm-train
-    url = https://github.com/FREEANIMA/diffusion-llm-train.git
-
-[submodule "diffusion-train"]
+[submodule "diffusion-image-train"]
     path = diffusion-train
-    url = https://github.com/FREEANIMA/diffusion-train.git
+    url = https://github.com/FREEANIMA/diffusion-image-train.git
 
 [submodule "diffusion-video-train"]
     path = diffusion-video-train
