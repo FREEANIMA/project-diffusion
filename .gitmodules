@@ -3,7 +3,7 @@
     url = https://github.com/FREEANIMA/diffusion-inference.git
 
 [submodule "diffusion-image-train"]
-    path = diffusion-train
+    path = diffusion-image-train
     url = https://github.com/FREEANIMA/diffusion-image-train.git
 
 [submodule "diffusion-video-train"]
