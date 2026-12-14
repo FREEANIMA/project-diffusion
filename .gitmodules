@@ -17,3 +17,7 @@
 [submodule "diffusion-video-cach"]
     path = diffusion-video-cach
     url = https://github.com/FREEANIMA/diffusion-video-cach.git
+
+[submodule "diffusion-language-train"]
+    path = diffusion-language-train
+    url = https://github.com/FREEANIMA/diffusion-language-train.git
