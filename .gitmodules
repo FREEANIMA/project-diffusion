@@ -11,5 +11,5 @@
     url = https://github.com/FREEANIMA/diffusion-video-train.git
 
 [submodule "diffusion-integrate-cach"]
-    path = diffusion-integrate-cache
+    path = diffusion-integrate-cach
     url = https://github.com/FREEANIMA/diffusion-integrate-cach.git
