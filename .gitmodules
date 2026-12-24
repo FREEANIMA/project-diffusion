@@ -6,18 +6,10 @@
     path = diffusion-image-train
     url = https://github.com/FREEANIMA/diffusion-image-train.git
 
-[submodule "diffusion-image-cach"]
-    path = diffusion-image-cach
-    url = https://github.com/FREEANIMA/diffusion-image-cach.git
-
 [submodule "diffusion-video-train"]
     path = diffusion-video-train
     url = https://github.com/FREEANIMA/diffusion-video-train.git
 
-[submodule "diffusion-video-cach"]
-    path = diffusion-video-cach
-    url = https://github.com/FREEANIMA/diffusion-video-cach.git
-
-[submodule "diffusion-language-train"]
-    path = diffusion-language-train
-    url = https://github.com/FREEANIMA/diffusion-language-train.git
+[submodule "diffusion-integrate-cach"]
+    path = diffusion-integrate-cach
+    url = https://github.com/FREEANIMA/diffusion-integrate-cach.git
