@@ -10,6 +10,6 @@
     path = diffusion-video-train
     url = https://github.com/FREEANIMA/diffusion-video-train.git
 
-[submodule "diffusion-integrate-cach"]
-    path = diffusion-integrate-cach
-    url = https://github.com/FREEANIMA/diffusion-integrate-cach.git
+[submodule "diffusion-integrate-cache"]
+    path = diffusion-integrate-cache
+    url = https://github.com/FREEANIMA/diffusion-integrate-cache.git
